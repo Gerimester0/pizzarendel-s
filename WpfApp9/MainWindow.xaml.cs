@@ -71,6 +71,11 @@ namespace WpfApp9
             kosar.Items.Refresh();
         }
 
-        
+        private void rendelesLead(object sender, RoutedEventArgs e)
+        {
+            MessageBox.Show("Rendelés leadva!");
+            pizzak.Clear();
+            dataGrid.Items.Refresh();
+        }
     }
 }
